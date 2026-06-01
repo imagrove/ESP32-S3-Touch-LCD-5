@@ -12,10 +12,10 @@
 void app_main(void)
 {
     // Initialize SD card 
-    if(waveshare_sd_card_init() == ESP_OK)
+    if(imagrove_sd_card_init() == ESP_OK)
     {
         // Test SD card functionality 
-        waveshare_sd_card_test();
+        imagrove_sd_card_test();
     }
 
     

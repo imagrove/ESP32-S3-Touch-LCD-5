@@ -30,7 +30,7 @@
 #define PIN_NUM_CS CONFIG_EXAMPLE_PIN_CS     /*!< Pin number for CS CS  */
 
 // Function prototypes for initializing and testing SD card functions
-esp_err_t waveshare_sd_card_init();
-esp_err_t waveshare_sd_card_test();
+esp_err_t imagrove_sd_card_init();
+esp_err_t imagrove_sd_card_test();
 
 #endif

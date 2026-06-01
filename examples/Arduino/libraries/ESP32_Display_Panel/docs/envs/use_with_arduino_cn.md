@@ -360,7 +360,7 @@ ESP32_Display_Panel 依赖于 `esp-lib-utils` 库，使用其提供的 `日志`�
 - [M5Stack](../../docs/board/board_m5stack.md#arduino-ide)
 - [Elecrow](../../docs/board/board_elecrow.md#arduino-ide)
 - [Jingcai](../../docs/board/board_jingcai.md#arduino-ide)
-- [Waveshare](../../docs/board/board_waveshare.md#arduino-ide)
+- [Imagrove](../../docs/board/board_imagrove.md#arduino-ide)
 - [VIEWE](../../docs/board/board_viewe.md#arduino-ide)
 
 ### 配置 LVGL

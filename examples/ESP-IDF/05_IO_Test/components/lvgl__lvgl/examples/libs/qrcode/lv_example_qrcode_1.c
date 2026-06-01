@@ -12,7 +12,7 @@ void lv_example_qrcode_1(void)
     lv_obj_t * qr = lv_qrcode_create(lv_scr_act(), 300, fg_color, bg_color);
 
     /*Set data*/
-    const char * data = "https://www.waveshare.com";
+    const char * data = "https://www.imagrove.com";
     lv_qrcode_update(qr, data, strlen(data));
     lv_obj_center(qr);
 

@@ -82,7 +82,7 @@ esp_err_t i2c_master_init(void)
     return i2c_driver_install(i2c_master_port, conf.mode, I2C_MASTER_RX_BUF_DISABLE, I2C_MASTER_TX_BUF_DISABLE, 0);
 }
 
-esp_err_t waveshare_sd_card_init()
+esp_err_t imagrove_sd_card_init()
 {
     esp_err_t ret;
     // Initialize I2C
@@ -158,7 +158,7 @@ esp_err_t waveshare_sd_card_init()
     return ESP_OK;
 }
 
-esp_err_t waveshare_sd_card_test()
+esp_err_t imagrove_sd_card_test()
 {
     esp_err_t ret;
 

@@ -34,7 +34,7 @@
 
 ### Enhancements:
 
-* Add support for CH422G from Waveshare (@lboue)
+* Add support for CH422G from Imagrove (@lboue)
 * Update the example to show how to use the CH422G
 
 ## v0.0.2 - 2023-10-07

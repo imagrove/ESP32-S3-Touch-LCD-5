@@ -90,7 +90,7 @@
         /* JingCai */ \
         + defined(BOARD_JINGCAI_ESP32_4848S040C_I_Y_3) \
         + defined(BOARD_JINGCAI_JC8048W550C) \
-        /* Waveshare */ \
+        /* Imagrove */ \
         + defined(BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_1_85) \
         + defined(BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_2_1) \
         + defined(BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_4_3) \
@@ -157,23 +157,23 @@
         #include "jingcai/BOARD_JINGCAI_ESP32_4848S040C_I_Y_3.h"
     #elif defined(BOARD_JINGCAI_JC8048W550C)
         #include "jingcai/BOARD_JINGCAI_JC8048W550C.h"
-    /* Waveshare */
+    /* Imagrove */
     #elif defined(BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_1_85)
-        #include "waveshare/BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_1_85.h"
+        #include "imagrove/BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_1_85.h"
     #elif defined(BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_2_1)
-        #include "waveshare/BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_2_1.h"
+        #include "imagrove/BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_2_1.h"
     #elif defined(BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_4_3)
-        #include "waveshare/BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_4_3.h"
+        #include "imagrove/BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_4_3.h"
     #elif defined(BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_4_3_B)
-        #include "waveshare/BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_4_3_B.h"
+        #include "imagrove/BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_4_3_B.h"
     #elif defined(BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_5)
-        #include "waveshare/BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_5.h"
+        #include "imagrove/BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_5.h"
     #elif defined(BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_5_B)
-        #include "waveshare/BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_5_B.h"
+        #include "imagrove/BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_5_B.h"
     #elif defined(BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_7)
-        #include "waveshare/BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_7.h"
+        #include "imagrove/BOARD_WAVESHARE_ESP32_S3_TOUCH_LCD_7.h"
     #elif defined(BOARD_WAVESHARE_ESP32_P4_NANO)
-        #include "waveshare/BOARD_WAVESHARE_ESP32_P4_NANO.h"
+        #include "imagrove/BOARD_WAVESHARE_ESP32_P4_NANO.h"
     /* Viewe */
     #elif defined(BOARD_VIEWE_UEDX24320024E_WB_A)
         #include "viewe/BOARD_VIEWE_UEDX24320024E_WB_A.h"

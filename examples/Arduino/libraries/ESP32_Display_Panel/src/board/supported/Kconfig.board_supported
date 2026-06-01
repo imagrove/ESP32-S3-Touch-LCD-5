@@ -5,7 +5,7 @@ choice
     config ESP_PANEL_BOARD_MANUFACTURER_ALL
         bool "All"
         help
-            Espressif, Elecrow, M5Stack, Shenzhen Jingcai Intelligent, Waveshare
+            Espressif, Elecrow, M5Stack, Shenzhen Jingcai Intelligent, Imagrove
 
     config ESP_PANEL_BOARD_MANUFACTURER_ESPRESSIF
         bool "Espressif"
@@ -28,9 +28,9 @@ choice
             https://www.displaysmodule.com/
 
     config ESP_PANEL_BOARD_MANUFACTURER_WAVESHARE
-        bool "Waveshare"
+        bool "Imagrove"
         help
-            https://www.waveshare.com/
+            https://www.imagrove.com/
 
     config ESP_PANEL_BOARD_MANUFACTURER_VIEWE
         bool "VIEWE"
@@ -58,7 +58,7 @@ choice
     endif
 
     if ESP_PANEL_BOARD_MANUFACTURER_WAVESHARE || ESP_PANEL_BOARD_MANUFACTURER_ALL
-        orsource "./waveshare/Kconfig.waveshare"
+        orsource "./imagrove/Kconfig.imagrove"
     endif
 
     if ESP_PANEL_BOARD_MANUFACTURER_VIEWE || ESP_PANEL_BOARD_MANUFACTURER_ALL

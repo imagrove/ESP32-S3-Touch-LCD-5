@@ -48,7 +48,7 @@
 
 * fix(lcd): use 'delete[]' instead of 'delete' for C array shared pointer @FranciscoMoya (#142)
 * fix(lcd): load vendor config from bus
-* fix(board): fix GT911 init error for waveshare boards
+* fix(board): fix GT911 init error for imagrove boards
 * fix(Kconfig): fix build error on esp-idf and incorrect descriptions @Cathgao (#133)
 * fix(examples): update PlatformIO lib & platform URLs
 
@@ -57,8 +57,8 @@
 ### Enhancements:
 
 * feat(lcd): add LCD controller JD9365 @Y1hsiaochunnn (#123)
-* feat(board): add board Waveshare ESP32-P4-NANO @Y1hsiaochunnn (#123)
-* feat(board): add board Waveshare ESP32-S3-Touch-LCD-4.3B/5/5B/7 @H-sw123 (#124)
+* feat(board): add board Imagrove ESP32-P4-NANO @Y1hsiaochunnn (#123)
+* feat(board): add board Imagrove ESP32-S3-Touch-LCD-4.3B/5/5B/7 @H-sw123 (#124)
 * feat(board): add configuration for ignoring board in Kconfig
 * feat(ci): use finer-grained file modification jobs
 
@@ -75,7 +75,7 @@
 * feat(lcd): add LCD controller EK79007
 * feat(lcd): add LCD controller ILI9881C
 * feat(panel): add support for MIPI-DSI LCD
-* feat(board): add support for Waveshare ESP32-S3-Touch-LCD-2.1 @martinroger (#117)
+* feat(board): add support for Imagrove ESP32-S3-Touch-LCD-2.1 @martinroger (#117)
 * feat(board): add support for Espressif ESP32-P4-Function-EV-Board
 * feat(examples): add MIPI-DSI LCD
 * feat(examples): optimize anti-tear rotation in lvgl_v8_port
@@ -90,7 +90,7 @@
 
 ### Enhancements:
 
-* feat(board): add support for Waveshare ESP32-S3-Touch-LCD-1.85 @martinroger (#115)
+* feat(board): add support for Imagrove ESP32-S3-Touch-LCD-1.85 @martinroger (#115)
 * feat(docs): add additional information about screen drift issue
 
 ### Bugfixes:
@@ -102,7 +102,7 @@
 ### Enhancements:
 
 * feat(board): add support for Fitipower EK9716B LCD controller for CrowPanel 7.0" board by @lboue (#78)
-* feat(board): add support for Waveshare ESP32-S3-Touch-LCD-4.3 by @lboue (#99)
+* feat(board): add support for Imagrove ESP32-S3-Touch-LCD-4.3 by @lboue (#99)
 
 ### Bugfixes:
 

@@ -15,13 +15,13 @@
  * 4) Send stop command to slave and wait for stop response from slave
  * 5) Stop the TWAI driver
  */
-#include "waveshare_twai_port.h" // Include the Waveshare TWAI port library 
+#include "imagrove_twai_port.h" // Include the Imagrove TWAI port library 
 
 void app_main(void) // Main application entry point 
 {
-    waveshare_twai_init(); // Initialize the Waveshare TWAI module 
+    imagrove_twai_init(); // Initialize the Imagrove TWAI module 
     while (1)              // Infinite loop 
     {
-        waveshare_twai_transmit(); // Transmit data using Waveshare TWAI 
+        imagrove_twai_transmit(); // Transmit data using Imagrove TWAI 
     }
 }

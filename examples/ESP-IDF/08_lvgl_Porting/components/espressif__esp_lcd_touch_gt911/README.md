@@ -6,7 +6,7 @@ Implementation of the GT911 touch controller with esp_lcd_touch component.
 
 | Touch controller | Communication interface | Component name | Link to datasheet |
 | :--------------: | :---------------------: | :------------: | :---------------: |
-| GT911            | I2C                     | esp_lcd_touch_gt911 | [WIKI](https://www.waveshare.com/wiki/7inch-Capacitive-Touch-LCD-C_Datasheets) |
+| GT911            | I2C                     | esp_lcd_touch_gt911 | [WIKI](https://www.imagrove.com/wiki/7inch-Capacitive-Touch-LCD-C_Datasheets) |
 
 ## Add to project
 

@@ -1,10 +1,10 @@
-#include "waveshare_io_port.h"
+#include "imagrove_io_port.h"
 
 void setup()
 {
     Serial.begin(115200); // Initialize serial communication
-    waveshare_io_test();   // Perform IO test
-    waveshare_lcd_init();  // Initialize LCD
+    imagrove_io_test();   // Perform IO test
+    imagrove_lcd_init();  // Initialize LCD
     Serial.println("IO test example end"); // Print end of IO test
 }
 

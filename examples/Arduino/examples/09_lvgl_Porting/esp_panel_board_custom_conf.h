@@ -33,9 +33,9 @@
  * @brief Board name (format: "Manufacturer:Model")
  */
 #if ESP_PANEL_USE_1024_600_LCD
-    #define ESP_PANEL_BOARD_NAME                "Waveshare:ESP32-S3-Touch-LCD-5B"
+    #define ESP_PANEL_BOARD_NAME                "Imagrove:ESP32-S3-Touch-LCD-5B"
 #else
-    #define ESP_PANEL_BOARD_NAME                "Waveshare:ESP32-S3-Touch-LCD-5"
+    #define ESP_PANEL_BOARD_NAME                "Imagrove:ESP32-S3-Touch-LCD-5"
 #endif
 
 /**

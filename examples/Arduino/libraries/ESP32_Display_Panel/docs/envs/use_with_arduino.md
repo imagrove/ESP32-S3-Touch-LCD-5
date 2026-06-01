@@ -360,7 +360,7 @@ If you are using a [supported board](../../README.md#supported-boards), here are
 - [M5Stack](../../docs/board/board_m5stack.md#arduino-ide)
 - [Elecrow](../../docs/board/board_elecrow.md#arduino-ide)
 - [Jingcai](../../docs/board/board_jingcai.md#arduino-ide)
-- [Waveshare](../../docs/board/board_waveshare.md#arduino-ide)
+- [Imagrove](../../docs/board/board_imagrove.md#arduino-ide)
 - [VIEWE](../../docs/board/board_viewe.md#arduino-ide)
 
 ### Configuring LVGL

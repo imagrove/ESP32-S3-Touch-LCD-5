@@ -1,6 +1,6 @@
 /*****************************************************************************
  * | File      	:   rtc_pcf85063a.c
- * | Author      :   Waveshare team
+ * | Author      :   Imagrove team
  * | Function    :   PCF85063A driver
  * | Info        :   PCF85063A 
  *----------------
